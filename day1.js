@@ -20,7 +20,7 @@ function multiply(input)
     let sorted = Array.from(occurrences).sort((a, b) => a[1]-b[1]); 
 
 
-    return Number(sorted[sorted.length-1][0]) * Number(sorted[sorted.length-2][0]) * Number(sorted[sorted.length-3][0]); 
+    return Number(sorted[0][0]) * Number(sorted[1][0]) * Number(sorted[3][0]); 
 }
 
 let input = `
